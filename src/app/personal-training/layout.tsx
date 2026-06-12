@@ -10,7 +10,24 @@ export const metadata: Metadata = {
     "PT Isle of Man",
     "one to one coaching Isle of Man",
     "personal training all levels Isle of Man",
+    "4 week kick start programme Isle of Man",
+    "weight loss personal trainer Isle of Man",
   ],
+  alternates: {
+    canonical: "https://nunosfitness.im/personal-training",
+  },
+  openGraph: {
+    title: "Personal Training | Nuno's Fitness Centre",
+    description: "One-to-one personal training in Douglas, Isle of Man. Goal-based coaching and nutrition guidance. Sessions from £20.",
+    url: "https://nunosfitness.im/personal-training",
+    images: [{ url: "/Nuno-perosnal-trainer.png", width: 1080, height: 1350, alt: "Nuno — Personal Trainer at Nuno's Fitness Centre" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Personal Training | Nuno's Fitness Centre",
+    description: "One-to-one personal training in Douglas, Isle of Man. Sessions from £20.",
+    images: ["/Nuno-perosnal-trainer.png"],
+  },
 };
 
 export default function PTLayout({
